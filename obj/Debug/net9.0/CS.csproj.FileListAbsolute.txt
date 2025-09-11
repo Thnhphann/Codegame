@@ -1,0 +1,15 @@
+D:\Project\CS\bin\Debug\net9.0\CS.exe
+D:\Project\CS\bin\Debug\net9.0\CS.deps.json
+D:\Project\CS\bin\Debug\net9.0\CS.runtimeconfig.json
+D:\Project\CS\bin\Debug\net9.0\CS.dll
+D:\Project\CS\bin\Debug\net9.0\CS.pdb
+D:\Project\CS\obj\Debug\net9.0\CS.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\CS\obj\Debug\net9.0\CS.AssemblyInfoInputs.cache
+D:\Project\CS\obj\Debug\net9.0\CS.AssemblyInfo.cs
+D:\Project\CS\obj\Debug\net9.0\CS.csproj.CoreCompileInputs.cache
+D:\Project\CS\obj\Debug\net9.0\CS.sourcelink.json
+D:\Project\CS\obj\Debug\net9.0\CS.dll
+D:\Project\CS\obj\Debug\net9.0\refint\CS.dll
+D:\Project\CS\obj\Debug\net9.0\CS.pdb
+D:\Project\CS\obj\Debug\net9.0\CS.genruntimeconfig.cache
+D:\Project\CS\obj\Debug\net9.0\ref\CS.dll
